@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite both the software and the associated paper."
-title: "CBH-CR hybrid model: crown base height and crown ratio for Korean forests from NFI data"
+title: "A Hybrid Allometric-Machine Learning Model for Crown Ratio and Crown Base Height: The Case of the Republic of Korea"
 abstract: >-
   A hybrid allometric (Hasenauer–Monserud) + machine-learning (XGBoost) pipeline that predicts
   crown base height (CBH) and crown ratio (CR) for tree species in the Republic of Korea from

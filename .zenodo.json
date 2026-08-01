@@ -1,0 +1,16 @@
+{
+  "title": "A Hybrid Allometric-Machine Learning Model for Crown Ratio and Crown Base Height: The Case of the Republic of Korea",
+  "upload_type": "software",
+  "description": "Code, trained model, and aggregate result tables for a hybrid allometric (Hasenauer-Monserud) + machine-learning (XGBoost) model that predicts crown ratio (CR) and crown base height (CBH) for tree species in the Republic of Korea from National Forest Inventory (NFI) data, with plot-disjoint cross-validation and nationwide 5 m mapping. Accompanies the manuscript in Ecological Informatics (ECOINF-D-25-04526). The NFI and NIFS forest-type (Imsang) source data are not redistributed here owing to licensing; retrieval steps are documented in the README.",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {"name": "Jeong, Yujeong", "affiliation": "National Institute for Green Technology (NIGT), Seoul, Republic of Korea"},
+    {"name": "Jo, Hyun-Woo", "affiliation": "OJEong Resilience Institute (OJERI), Korea University, Seoul, Republic of Korea; International Institute for Applied Systems Analysis (IIASA), Laxenburg, Austria", "orcid": "0000-0001-6127-883X"},
+    {"name": "Kim, Monil", "affiliation": "Division of ICT Convergence, Pyeongtaek University, Republic of Korea"},
+    {"name": "Roh, Minwoo", "affiliation": "Division of ICT Convergence, Pyeongtaek University, Republic of Korea; OJEong Resilience Institute (OJERI), Korea University, Republic of Korea", "orcid": "0000-0003-0815-3469"},
+    {"name": "Kim, Sunwoo", "affiliation": "Department of Environmental Science and Ecological Engineering, Korea University, Seoul, Republic of Korea"},
+    {"name": "Lee, Woo-Kyun", "affiliation": "OJEong Resilience Institute (OJERI) & Department of Environmental Science and Ecological Engineering, Korea University, Seoul, Republic of Korea", "orcid": "0000-0002-2188-359X"}
+  ],
+  "keywords": ["crown base height", "crown ratio", "forest inventory", "allometric model", "XGBoost", "plot-disjoint cross-validation", "Republic of Korea"]
+}
