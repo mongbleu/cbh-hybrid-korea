@@ -34,6 +34,13 @@ license: MIT
 repository-code: "https://github.com/mongbleu/cbh-hybrid-korea"
 version: "1.0"
 date-released: "2026-08-01"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21736584"
+    description: "Concept DOI (all versions) on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.21736585"
+    description: "Version 1 DOI on Zenodo"
 keywords:
   - crown base height
   - crown ratio

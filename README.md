@@ -51,6 +51,10 @@ export CBH_RASTER_DIR=/path/to/rasters        # Windows: set CBH_RASTER_DIR=D:\p
 ```
 
 ## Data availability
+This code is openly available on GitHub (https://github.com/mongbleu/cbh-hybrid-korea) and archived on
+Zenodo — **DOI: [10.5281/zenodo.21736584](https://doi.org/10.5281/zenodo.21736584)** (concept DOI, always
+resolves to the latest version).
+
 This repository ships **code, the trained model, and aggregate result tables only**. The National Forest
 Inventory (6th/7th) tree records and the NIFS forest-type (Imsang) data are held by the Korea Forest
 Service and the National Institute of Forest Science and are **not redistributed here** owing to
@@ -74,4 +78,5 @@ your `CBH_RASTER_DIR`.
 
 ## Citation & license
 See `CITATION.cff`. Code is released under the **MIT License** (`LICENSE`); the license covers code only,
-not the data. A Zenodo DOI will be added on public release.
+not the data. Archived on Zenodo — concept DOI **10.5281/zenodo.21736584**
+(this release, v1: 10.5281/zenodo.21736585).
